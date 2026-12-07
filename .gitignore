@@ -1,0 +1,15 @@
+# Lingkungan & kredensial rahasia
+.env
+.env.*
+!.env.example
+
+# Cache & environment Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# File editor / sistem
+.DS_Store
+Thumbs.db
